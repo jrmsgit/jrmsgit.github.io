@@ -5,11 +5,11 @@ draft: false
 type: page
 ---
 
-Preparación sin horno!
+¡Preparación sin horno!
 
 ## Relleno
 
-* 75g manteca
+* 75 g manteca
 * 2/3 taza azúcar
 * 1 cucharadita canela
 * 3-4 manzanas (verdes o rojas)
@@ -31,7 +31,7 @@ masa.
 * 1 taza harina leudante
 * 1/3 taza azúcar
 * 1 cucharadita de canela
-* 75g manteca derretida
+* 75 g manteca derretida
 * 1/3 taza leche
 * 1/3 taza agua
 * 1 huevo
@@ -40,9 +40,9 @@ masa.
 
 En un recipiente mezclar el azúcar, la canela y la harina.
 
-Agregar la manteca derretida, la leche el huevo y el agua.
+Agregar la manteca derretida, la leche, el huevo y el agua.
 
-Mezclar todo (pedirle a marta).
+Mezclar todo (pedirle a Marta).
 
 Luego de los 10 minutos de cocción agregar las nueces sobre las manzanas.
 

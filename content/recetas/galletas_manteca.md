@@ -5,16 +5,16 @@ draft: false
 type: page
 ---
 
-Para unas 100~120 galletitas, de unos 4,5cms de diámetro y unos 3mm de alto.
+Para unas 100-120 galletitas, de unos 4,5 cm de diámetro y unos 3 mm de alto.
 
 ## Ingredientes
 
-* 500g de harina 0000
-* 3g de sal
-* 250g de azúcar impalpable
-* 300g de manteca
+* 500 g de harina 0000
+* 3 g de sal
+* 250 g de azúcar impalpable
+* 300 g de manteca
 * 2 huevos
-* 2 tapitas de escencia de vainilla
+* 2 tapitas de esencia de vainilla
 * ralladura de un limón chico entero
 
 ## Preparación
@@ -22,7 +22,7 @@ Para unas 100~120 galletitas, de unos 4,5cms de diámetro y unos 3mm de alto.
 Mezclar la manteca y el azúcar hasta hacer una pasta. Si se derrite la manteca
 primero, es más fácil y me gusta más como queda.
 
-Agregarle la escencia de vainilla, la ralladura de limón y los huevos de a
+Agregarle la esencia de vainilla, la ralladura de limón y los huevos de a
 uno, mezclando.
 
 Mezclar la harina con la sal.
@@ -37,6 +37,6 @@ Enmantecar y enharinar una fuente para el horno.
 Estirar la masa con las manos y palo preferentemente, cortar las galletas y
 colocarlas en la fuente para el horno.
 
-Hornear por 15 minutos apróximadamente a unos 180°.
+Hornear por 15 minutos aproximadamente a unos 180 °C.
 
 Sacar del horno y espolvorear azúcar encima. Dejar enfriar unos minutos.

@@ -9,11 +9,11 @@ type: page
 
 ## Ingredientes
 
-* 200cc crema de leche.
-* 300gr chocolate semi amargo.
+* 200 ml crema de leche.
+* 300 g chocolate semiamargo.
 * 1 lata leche condensada.
 * 1 cucharada ralladura de naranja.
-* 50cc jugo de naranja.
+* 50 ml jugo de naranja.
 
 ## Preparación
 
