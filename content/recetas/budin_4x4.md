@@ -5,10 +5,14 @@ draft: false
 type: page
 ---
 
+## Ingredientes
+
 * 180 g harina
 * 180 g azúcar
 * 180 g manteca (o aceite)
 * 180 g huevos (3 unidades)
+
+## Preparación
 
 Mezclar todo y al horno...
 

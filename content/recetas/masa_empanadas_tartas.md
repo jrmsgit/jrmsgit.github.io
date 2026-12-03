@@ -5,10 +5,14 @@ draft: false
 type: page
 ---
 
+## Ingredientes
+
 * 2 tazas de harina
 * 1 cucharadita de sal
 * 1 cucharadita de polvo de hornear
 * 1/3 de taza de aceite y completar la taza con agua hirviendo
+
+## Preparación
 
 Primero mezclar los ingredientes secos. Agregar el agua con el aceite y mezclar.
 
