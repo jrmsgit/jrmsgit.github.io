@@ -12,3 +12,4 @@ type: page
 * [Tarta Invertida Manzana](/recetas/tarta_invertida_manzana/)
 * [Torta Naranja Manzana](/recetas/torta_naranja_manzana/)
 * [Budín 4x4](/recetas/budin_4x4/)
+* [Masa para empanadas o tartas](/recetas/masa_empanadas_tartas/)
