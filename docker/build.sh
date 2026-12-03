@@ -1,10 +1,8 @@
 #!/bin/sh
 set -eu
 
-_UID=$(id -u)
-_GID=$(id -g)
+_USER=$(id -u -n)
 
 exec docker build --rm \
-	--build-arg "DEVEL_UID=${_UID}" \
-	--build-arg "DEVEL_GID=${_GID}" \
+	--build-arg "DEVEL_USER=${_USER}" \
 	-t jrmsgit/site .

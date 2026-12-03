@@ -1,7 +1,9 @@
-FROM debian:forky-20250908-slim
+FROM jrmsdev/claude
 
 LABEL maintainer="Jeremías Casteglione <jrmsdev@gmail.com>"
-LABEL version="250707"
+LABEL version="261203"
+
+ENV JRMSGIT_UPDATE=261203
 
 USER root:root
 WORKDIR /root
@@ -11,12 +13,10 @@ ENV HOME=/root
 
 ENV DEBIAN_FRONTEND=noninteractive
 
-ENV APT_INSTALL='bash openssl ca-certificates media-types less wget npm make shellcheck'
-
 RUN apt-get clean \
 	&& apt-get update -yy \
 	&& apt-get dist-upgrade -yy --purge \
-	&& apt-get install -yy --no-install-recommends ${APT_INSTALL} \
+	&& apt-get install -yy --no-install-recommends npm \
 	&& apt-get clean \
 	&& apt-get autoremove -yy --purge \
 	&& rm -rf /var/lib/apt/lists/* \
@@ -26,30 +26,18 @@ RUN apt-get clean \
 COPY ./hugo/install.sh /tmp/hugo-install.sh
 RUN /bin/sh /tmp/hugo-install.sh && rm -f /tmp/hugo-install.sh
 
-ARG DEVEL_UID=1000
-ARG DEVEL_GID=1000
+ARG DEVEL_USER=jrms
 
-ENV DEVEL_UID=${DEVEL_UID}
-ENV DEVEL_GID=${DEVEL_GID}
+ENV DEVEL_USER=${DEVEL_USER}
 
-RUN groupadd -o -g ${DEVEL_GID} devel \
-	&& useradd -o -d /home/devel -m -c 'devel' -g ${DEVEL_GID} -u ${DEVEL_UID} devel \
-	&& chmod -v 0750 /home/devel
+RUN install -v -m 0750 -o ${DEVEL_USER} -g ${DEVEL_USER} -d /opt/jrmsgit
+RUN install -v -m 0750 -o ${DEVEL_USER} -g ${DEVEL_USER} -d /opt/jrmsgit/site
 
-RUN printf 'umask %s\n' '027' >>/home/devel/.profile
-RUN printf "export PS1='%s '\n" '\u@\h:\W\$' >>/home/devel/.profile
+USER ${DEVEL_USER}:${DEVEL_USER}
+WORKDIR /home/${DEVEL_USER}
 
-COPY ./docker/user-login.sh /usr/local/bin/user-login.sh
-RUN chmod -v 0755 /usr/local/bin/user-login.sh
-
-RUN install -v -m 0750 -o devel -g devel -d /opt/jrmsgit
-RUN install -v -m 0750 -o devel -g devel -d /opt/jrmsgit/site
-
-USER devel:devel
-WORKDIR /home/devel
-
-ENV USER=devel
-ENV HOME=/home/devel
+ENV USER=${DEVEL_USER}
+ENV HOME=/home/${DEVEL_USER}
 
 RUN npm version
 RUN npx --version
@@ -57,5 +45,7 @@ RUN hugo version
 
 ENV HUGO_BASEURL=http://localhost:8045
 ENV HUGO_ENVIRONMENT=development
+
+RUN /usr/local/bin/claude --version
 
 ENTRYPOINT ["/usr/local/bin/user-login.sh"]
