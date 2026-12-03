@@ -11,3 +11,4 @@ type: page
 * [Galletas Manteca](/recetas/galletas_manteca/)
 * [Tarta Invertida Manzana](/recetas/tarta_invertida_manzana/)
 * [Torta Naranja Manzana](/recetas/torta_naranja_manzana/)
+* [Budín 4x4](/recetas/budin_4x4/)
