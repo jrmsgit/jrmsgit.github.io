@@ -1,6 +1,6 @@
 #!/bin/sh
 set -eu
-HUGO_VERSION=0.150.0
+HUGO_VERSION=0.171.0
 ARCH=$(dpkg --print-architecture)
 wget -q -O /tmp/hugo.deb \
 	"https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-${ARCH}.deb"
